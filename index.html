@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expence Tracker</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div class="container">
+        <h3>Expence Tracker<h3>
+            <form onsubmit="handleSubmit(event)">
+                <input type="text" id="title" placeholder="Enter title"/>
+                <input type="number" id="amount" placeholder="Enter amount"/>
+                <button type="submit">Add</button>
+            </form>
+
+            <ul id="expenseList"></ul>
+            <div class="total-box">
+                Total: <span id="total">0</span>
+            </div>
+
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
